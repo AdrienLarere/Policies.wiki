@@ -1,11 +1,7 @@
 If you are experiencing any problem with the app, please contact 
 
 ```
-adrien
-
-dot
-
-larere
+lefrenchgame
 
 at 
 
@@ -16,6 +12,6 @@ dot
 com
 ```
 
-With "LeFrenchGame" in the subject.
+With "LeFrenchGame Support" in the subject.
 
 Thank you!
