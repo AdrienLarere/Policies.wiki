@@ -1,4 +1,4 @@
-# LeFrenchGame Confidentiality Policy
+# Le French Game Privacy/Confidentiality Policy
 
 ## Introduction
 Welcome to LeFrenchGame (also referred to as "LeGame"). This confidentiality policy outlines how we handle user data and protect your privacy while using our application. We are committed to ensuring the privacy and security of your information.
